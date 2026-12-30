@@ -7,3 +7,9 @@ Changelog], and this project adheres to
 https://semver.org/spec/v2.0.0.html[Semantic Versioning].
 
 === [Unreleased]
+
+=== [0.1.1]
+
+==== Changed
+
+* The package UUID is now version 8 (ADR-008). Julia treats this as a new package, so projects that list the old UUID must change it.
